@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Hotelaria" content="Hotel Aurora Palace" />
+    <meta name="description" content="Site Html5 e Css3 - Tema Hoel, Guesthouse" />
+    <meta name="keywords" content="Hotel Aurora Palace, Aurora Palace, Guest House." />
+    <meta name="author" content="Nicolau Sara (Drácula)" />
+    <meta name="URL" content="https://www.www.seusite.com" />
+    <link rel="shortcut icon" href="img/Logo2.png" type="img_icon">
+    <link rel="stylesheet" href="Assets/Css/style.css">
+    <link rel="stylesheet" href="Assets/Css/contacto.css">
+    <title>Hotel Aurora Palace</title>
+</head>
+<body>
+    <nav>
+        <h2 id="centro">Hotel Aurora Palace</h2>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="serviços.html">serviços</a></li>
+            <li><a href="sobre.html">sobre</a></li>
+            <li><a href="contacto.html" class="active">contacto</a></li>
+        </ul>
+    </nav>
+    <div class="formulario">
+        <h3>ENTRE EM CONTACTO</h3>
+        <div class="linha"></div><br><br>
+        <form action="" method="get">
+            <label for="Pnom">Nome Completo*</label><br>
+            <input type="text" name="nome" id="nome_completo" placeholder="Digite o seu nome completo aqui" required><br><br>
+            <label for="email">Endereço de Email*</label><br>
+            <input type="email" name="email" id="email" placeholder="Examplo: usuarior@website.com" required><br><br>
+            <label for="telefone">Telefone*</label><br>
+            <input type="tel" name="telefone" id="telefone" placeholder="+244 334 987 098" required><br><br>
+            <label for="select">Tipo de Cliente*</label><br>
+            <select name="tipo_cliente">
+                <option value="0" ></option>
+                <option value="1">Particular</option>
+                <option value="2">Empresa</option>
+                <option value="3">Agência de Viagem</option>
+                <option value="4">Imprensa</option>
+            </select>
+            <br><br>
+            <label for="assunto">Assunto</label><br>
+            <textarea name="assunto" id="assunto" cols="55" rows="10" placeholder="O que deseja?" required></textarea>
+            <br><br>
+            <input class="enviar" type="submit" value="Enviar">
+        </form>
+    </div>
+ <!--rodapé-->
+    <footer>
+        <div class="ft_logo"><!--logotipo da empresa-->
+            <h3>Hotel Aurora Palace</h3>
+            <img src="Assets/Logo.JPG" alt="Logotipo do Hotel">
+        </div>
+
+        <div class="ft_info"><!--Informaçoes da empresa-->
+            <h3>Informações Adicionais</h3>
+            <ol>
+                <li>Endereço: Rua Comandante Gika nº 125, Luanda, Angola</li>
+                <li><a href="tel:++244 923456789">Tel: +244 923 456 789</a></li>
+                <li><a href="mailto:reservas@aurorapalace.co.ao">Email: reservas@aurorapalace.co.ao</a></li>
+                <li>Atendimento: Segunda a Domingo, 24h/7</li>
+            </ol>
+        </div>
+
+        <div class="mapa_site">
+            <h3>Links Rápidos</h3>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="serviços.html">serviços</a></li>
+                <li><a href="sobre.html">sobre</a></li>
+                <li><a href="contacto.html">contacto</a></li>
+            </ul> 
+        </div>
+
+        <div class="ft_redes_sociais"><!--Suas redes sociais-->
+            <h3>Redes Sociais</h3>
+            <div>
+                <a href=""><img src="Assets/Icon/facebook.svg" alt="Icone do facebook"></a>
+                <a href=""><img src="Assets/Icon/instagram.svg" alt="Icone do instagram"></a>
+                <a href=""><img src="Assets/Icon/linkedin.svg" alt="Icone do youtube"></a>
+            </div>
+        </div>
+    </footer>
+        <p class="direitos">&#169 Todos os direitos reservados a Lorem</p>
+</body>
+</html>

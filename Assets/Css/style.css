@@ -1,0 +1,821 @@
+body {
+  color: #fff;
+  background-color: #1c1c1c;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+/*Navbar*/
+nav {
+  background-color: #1c1c1c;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  font-size: 1.2rem;
+  align-items: center;
+  justify-content: space-around;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+nav h2 {
+  font-style: italic;
+  color: #fff;
+}
+
+nav a {
+  color: #fff;
+  font-size: 18px;
+  justify-content: space-between;
+  text-decoration: none;
+}
+
+nav a.active {
+  background-color: white;
+  color: black;
+  padding: 9px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  padding: 8px;
+  justify-content: space-between;
+  list-style: none;
+}
+
+nav a:hover {
+  background-color: white;
+  color: black;
+  padding: 9px;
+}
+
+@media screen and (max-width: 709px) {
+  /*Reponsividade Smartphones e Tablets*/
+  nav {
+    display: block;
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+  }
+
+  nav a:hover {
+    background-color: white;
+    color: black;
+    padding: 9px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  /*Reponsividade teclado*/
+  nav {
+    display: block;
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav ul {
+    display: block;
+    justify-content: center;
+    padding: 0.5rem;
+  }
+
+  nav a:hover {
+    background-color: white;
+    color: black;
+    padding: 9px;
+  }
+}
+
+/*Index section*/
+.Boas_vindas {
+  padding: 14px;
+  text-align: center;
+}
+
+.Boas_vindas h1 {
+  font-size: 3rem;
+  font-style: italic;
+}
+
+.read_more {
+  background-color: #fff;
+  color: #000;
+  padding: 0.7rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.Boas_vindas a {
+  text-decoration: none;
+  color: #000;
+}
+
+.read_more:hover {
+  background-color: #4682b4;
+  color: #fff;
+}
+
+/*Sobre nos index*/
+.About_us_index {
+  /*Foto do index e legenda*/
+  display: flex;
+  padding: 3.5rem;
+  gap: 12px;
+  align-items: center;
+}
+
+.About_us_index a {
+  text-decoration: none;
+  color: #000;
+}
+
+.caixa_texto {
+  /*Legenda da foto lateral*/
+  text-align: justify;
+}
+
+.caixa_foto {
+  padding: 0.5rem;
+}
+
+.caixa_foto img {
+  /*Foto lateral*/
+  width: 90%;
+  height: 13%;
+}
+
+@media screen and (max-width: 480px) {
+  /*Responsividade em mobile*/
+  .caixa_foto img {
+    width: 100%;
+  }
+
+  .Boas_vindas {
+    width: 90%;
+  }
+
+  .Boas_vindas h1 {
+    font-size: 28px;
+  }
+
+  .About_us_index {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .caixa_texto {
+    width: 100%;
+    text-wrap: unset;
+  }
+
+  .caixa_foto {
+    padding: 0rem;
+  }
+}
+
+@media screen and (max-width: 834px) {
+  /*Responsividade em tablet*/
+  .caixa_foto img {
+    width: 100%;
+  }
+
+  .About_us_index {
+    display: flex;
+    gap: 22px;
+  }
+
+  .caixa_texto {
+    width: 80%;
+    text-wrap: unset;
+  }
+
+  .caixa_foto {
+    width: 70%;
+    padding: 0rem;
+  }
+}
+
+/*Nossos servicos section index*/
+.Nossos_servicos_index {
+  align-items: center;
+}
+
+.boxp {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 2.9rem;
+  justify-content: space-around;
+  justify-content: center;
+  align-items: center;
+  gap: 43px;
+}
+
+.boxp a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #000;
+  text-align: justify;
+}
+
+.boxp button {
+  cursor: pointer;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.boxa,
+.boxb,
+.boxc,
+.boxd {
+  background-color: #4682b4;
+  padding: 12px;
+  color: #000;
+  box-shadow: 0 0 12px 3px #fff;
+}
+
+.boxp img {
+  width: 99%;
+  height: 10rem;
+  aspect-ratio: 1 / 1;
+}
+
+.box3 {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding: 43px;
+  align-items: center;
+  justify-content: center;
+}
+
+.box3 img {
+  /*Icones dos servicos disponiveis*/
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+  width: 75%;
+  aspect-ratio: 1 / 1;
+}
+
+.box3 figcaption {
+  text-align: left;
+}
+
+@media screen and (max-width: 1024px) {
+  /*Responsividade tablet*/
+  .Nossos_servicos_index {
+    position: relative;
+    left: 3.1%;
+  }
+
+  .boxp {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 43px;
+    position: relative;
+  }
+
+  .boxp img {
+    width: 99%;
+    height: 10rem;
+    aspect-ratio: 1 / 1;
+  }
+
+  .box3 {
+    /*Icones dos servicos index*/
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .box4 figcaption {
+    position: relative;
+    left: 17%;
+  }
+
+  .centro {
+    position: relative;
+    left: 10%;
+    text-align: center;
+  }
+
+  .box3 img {
+    /*Icones dos servicos*/
+    position: relative;
+    left: 47%;
+    width: 40%;
+  }
+
+  .box3 figcaption {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /*Responsividade mobile*/
+  .Nossos_servicos_index {
+    position: relative;
+    left: 0.3%;
+  }
+
+  .boxp {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 43px;
+  }
+
+  .boxp img {
+    width: 99%;
+    height: 10rem;
+    aspect-ratio: 1 / 1;
+  }
+
+  .box3 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .box4 figcaption {
+    position: relative;
+    left: 17%;
+  }
+
+  .centro {
+    position: relative;
+    left: 0.5%;
+    text-align: center;
+  }
+
+  .box3 img {
+    /*Icones dos servicos*/
+    position: relative;
+    left: 32%;
+    width: 40%;
+  }
+
+  .box4 figcaption {
+    text-align: center;
+    position: relative;
+    left: 4.7%;
+  }
+}
+/*Fim index*/
+
+/*Sobre nos section/page*/
+h2 {
+  text-align: center;
+  font-style: italic;
+  text-transform: capitalize;
+}
+.about {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 33px;
+  padding: 64px;
+  text-align: justify;
+  text-align: center;
+}
+
+.linhaa {
+  /*Linha por baixo dos titulos*/
+  background-color: #4682b4;
+  padding: 1px 1px;
+  width: 46%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.linha_galeria {
+  background-color: #4682b4;
+  padding: 1px 1px;
+  width: 13%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.team_pai {
+  /*Comportamento das divs da seccao nossa equipe*/
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 56px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  left: 4.5%;
+}
+
+.team_filho img {
+  /*Comportamento das imagens da seccao nossa equipe*/
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.team_filho p {
+  font-style: italic;
+  text-transform: capitalize;
+}
+
+.fotos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 18px;
+  gap: 12px;
+}
+
+.fotos img {
+  width: 90%;
+}
+
+@media screen and (max-width: 1440px) {
+  /*Responsividade da laptop*/
+  .team_pai {
+    /*Comportamento das divs da seccao nossa equipe*/
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 56px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 1.2%;
+  }
+
+  .about_content {
+    text-align: center;
+  }
+
+  .team_pai {
+    align-items: center;
+  }
+
+  .team_pai img {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 834px) {
+  /*Responsividade da parte do team em mobile e tablet*/
+  .about {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 33px;
+    padding: 64px;
+  }
+
+  .about p {
+    text-align: center;
+  }
+
+  .team_pai {
+    /*Comportamento das divs da seccao nossa equipe*/
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    position: relative;
+    left: 1%;
+    text-align: center;
+  }
+
+  .fotos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 18px;
+    gap: 12px;
+    position: relative;
+    left: 3%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /*Responsividade da galeria de fotos em Mobile*/
+
+  .team_pai {
+    /*Comportamento das divs da seccao nossa equipe*/
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    position: relative;
+    left: 1%;
+    text-align: center;
+  }
+
+  .fotos {
+    /*Responsividade da galeria de fotos*/
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding: 18px;
+    gap: 12px;
+    position: relative;
+    left: 5%;
+  }
+}
+
+/*Fim*/
+
+/*Servicos section*/
+
+.titulo_servico {
+  text-align: center;
+}
+
+.serviços_servicos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 25px;
+}
+
+#cartao_servico p {
+  text-align: justify;
+}
+
+#cartao_servico {
+  background-color: #4682b4;
+  border-radius: 18px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+#cartao_servico img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1440px) {
+  /*Responsividade laptop*/
+
+  .serviços_servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap: 15px;
+    padding: 25px;
+    justify-content: center;
+  }
+
+  #cartao_servico p {
+    text-align: justify;
+  }
+
+  #cartao_servico {
+    background-color: #4682b4;
+    border-radius: 18px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  #cartao_servico img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 834px) {
+  /*Responsividade tablet*/
+
+  .serviços_servicos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 25px;
+  }
+
+  #cartao_servico p {
+    text-align: justify;
+  }
+
+  #cartao_servico {
+    background-color: #4682b4;
+    border-radius: 18px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  #cartao_servico img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /*Responsividade mobile*/
+  .serviços_servicos {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+    padding: 12px;
+  }
+
+  #cartao_servico {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+  }
+
+  #cartao_servico img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+}
+
+/*Login section/ Page*/
+
+.login_pag {
+  padding: 54px;
+  background-color: #4682b4;
+  text-align: center;
+}
+
+.login_pag img {
+  width: 9%;
+}
+
+.login_pag label {
+  color: #000;
+}
+
+.login_pag input {
+  padding: 8px;
+  width: 18%;
+}
+
+.login_pag a {
+  color: #000;
+}
+
+.login_pag button {
+  background-color: #fa8072;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  width: 10%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media screen and (max-width: 480px) {
+  /*Responsividade em Mobile*/
+
+  .login_pag {
+    padding: 54px;
+    background-color: #4682b4;
+    text-align: center;
+  }
+
+  .login_pag img {
+    width: 35%;
+  }
+
+  .login_pag input {
+    padding: 8px;
+    width: 70%;
+  }
+
+  .login_pag button {
+    width: 40%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  /*Responsividade Tablets*/
+
+  .login_pag {
+    padding: 54px;
+    background-color: #4682b4;
+    text-align: center;
+  }
+
+  .login_pag img {
+    width: 30%;
+  }
+
+  .login_pag input {
+    padding: 8px;
+    width: 70%;
+  }
+
+  .login_pag button {
+    width: 40%;
+  }
+}
+
+/*Footer*/
+footer {
+  color: #fff;
+  cursor: pointer;
+  padding: 0.8rem;
+  margin: 0;
+  align-items: center;
+  display: grid;
+  justify-content: space-around;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.direitos {
+  text-align: center;
+  font-style: italic;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  align-items: center;
+}
+
+footer h3 {
+  align-items: center;
+}
+
+.mapa_site ul {
+  text-transform: capitalize;
+  padding: 0.1rem 0.1rem;
+  list-style: none;
+}
+
+footer ol {
+  padding: 0.1rem 0rem;
+  list-style-type: none;
+}
+
+/*Imagens do footer*/
+.ft_redes_sociais img {
+  /*Icones redes sociais*/
+  width: 18%;
+}
+
+.ft_redes_sociais {
+  /*Posicionamento dos Icones redes sociais*/
+  padding-bottom: 1.4rem;
+}
+
+.ft_logo img {
+  /*Logotipo do Hotel*/
+  width: 24%;
+  height: 1%;
+}
+
+/*Comportamento dos elementos footer*/
+.ft_info a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+footer li:hover {
+  padding-left: 0.6rem;
+}
+
+@media screen and (max-width: 709px) {
+  footer {
+    display: block;
+  }
+
+  .ft_logo img {
+    /*Logotipo do Hotel*/
+    width: 15%;
+    height: 1%;
+  }
+
+  .ft_redes_sociais img {
+    /*Icones redes sociais*/
+    width: 9%;
+  }
+}
+
+@media screen and (max-width: 834px) {
+  footer {
+    display: block;
+  }
+
+  .ft_logo img {
+    /*Logotipo do Hotel*/
+    width: 15%;
+    height: 1%;
+  }
+
+  .ft_redes_sociais img {
+    /*Icones redes sociais*/
+    width: 9%;
+  }
+}
